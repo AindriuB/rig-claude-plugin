@@ -1,0 +1,12 @@
+{
+  "name": "rig-tasks",
+  "version": "0.1.0",
+  "description": "A pane that renders rig's task tree, ready work, workflow and task detail, kept live",
+  "author": {
+    "name": "AindriuB",
+    "url": "https://github.com/AindriuB"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/AindriuB/rig-claude-plugin",
+  "types": "./types/index.d.ts"
+}

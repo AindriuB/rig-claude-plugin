@@ -1,0 +1,6 @@
+{
+  "name": "rig",
+  "description": "Claude Code plugins for rig, the branch-per-task workflow tool",
+  "owner": { "name": "AindriuB", "url": "https://github.com/AindriuB" },
+  "plugins": [{ "name": "rig-tasks", "source": "./" }]
+}
